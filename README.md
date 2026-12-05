@@ -38,13 +38,13 @@ Because Vesper includes an Express backend (`server.ts`) for music search, lyric
 1. Push this repo to GitHub.
 2. Go to [render.com](https://render.com) → **New +** → **Blueprint** (or **Web Service**).
 3. Connect your GitHub repository (Render detects `render.yaml` automatically).
-   - **Build Command**: `npm install && npm run build`
+   - **Build Command**: `npm install --legacy-peer-deps && npm run build`
    - **Start Command**: `npm start`
    - **Environment Variable**: `NODE_ENV=production`
 4. Click **Deploy Web Service**.
 
 ### Option 2: Railway / Koyeb
 1. Connect your GitHub repo.
-2. Build command: `npm install && npm run build`
+2. Build command: `npm install --legacy-peer-deps && npm run build`
 3. Start command: `NODE_ENV=production npm start`
 4. Set `NODE_ENV=production` (and ensure Node 22+ is active).
